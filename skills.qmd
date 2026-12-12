@@ -1,0 +1,32 @@
+---
+title: "Skills & Certifications"
+---
+
+# Skills
+
+**Analytics & Research:** R, SQL, Excel, PivotTables, Quarto, meta-analysis workflows, evidence synthesis, data provenance, reproducible reporting, survey analysis, marketing research.
+
+**Digital Marketing:** Digital advertising, Google Ads, email marketing, inbound marketing, e-commerce, Shopify, content strategy, LinkedIn management.
+
+**Communication:** Marketing writing, presentations, cross-cultural communication; Mandarin, Cantonese, English, Korean.
+
+## CEP methods
+
+**Human-benchmarked AI research:** CALIPER-assisted coding, human-versus-AI comparison, outcome-construct alignment, effect-size extraction, robustness analysis, and decision-dashboard planning.
+
+# Selected certifications
+
+<div class="certificate-grid">
+<div class="cert"><strong>Google Data Analytics Professional Certificate</strong><p class="muted">Google · 2024</p></div>
+<div class="cert"><strong>Google Analytics Certification</strong><p class="muted">Google Skillshop · 2026 edition</p><img src="certificates/google-analytics-2026.png" alt="Google Analytics certificate"></div>
+<div class="cert"><strong>Google Ads Search Certification</strong><p class="muted">Google Skillshop · 2026</p><img src="certificates/google-ads-search.png" alt="Google Ads Search certificate"></div>
+<div class="cert"><strong>Digital Advertising</strong><p class="muted">HubSpot Academy</p><img src="certificates/hubspot-digital-advertising.png" alt="HubSpot Digital Advertising certificate"></div>
+<div class="cert"><strong>Email Marketing</strong><p class="muted">HubSpot Academy</p><img src="certificates/hubspot-email.png" alt="HubSpot Email Marketing certificate"></div>
+<div class="cert"><strong>HubSpot Reporting</strong><p class="muted">HubSpot Academy</p><img src="certificates/hubspot-reporting.png" alt="HubSpot Reporting certificate"></div>
+<div class="cert"><strong>Inbound Marketing Optimization</strong><p class="muted">HubSpot Academy</p><img src="certificates/hubspot-optimization.png" alt="HubSpot Inbound Marketing Optimization certificate"></div>
+<div class="cert"><strong>AI-Powered Shopping Ads</strong><p class="muted">Google Skillshop</p><img src="certificates/google-shopping.png" alt="Google Shopping Ads certificate"></div>
+<div class="cert"><strong>Generative AI for Marketing</strong><p class="muted">American Marketing Association / LinkedIn Learning · 2026</p></div>
+<div class="cert"><strong>Digital Marketing Simternship</strong><p class="muted">Stukent · 2025</p></div>
+</div>
+
+Certificates reflect earned credentials; validity dates vary by issuer.

@@ -1,0 +1,109 @@
+---
+title: "AI-Assisted Evidence Synthesis for Marketing Decisions"
+description: "A human-benchmarked meta-analysis of personalization that tests AI-assisted coding before translating evidence into TBFI decision support."
+date: "2026-12-11"
+---
+
+[← Back to Portfolio](../projects.qmd)
+
+# AI-Assisted Evidence Synthesis for Marketing Decisions
+
+**MSDM CEP · TBFI · Human-benchmarked meta-analysis of personalization**
+
+## The project in one sentence
+
+Our team is testing whether AI-assisted evidence synthesis can be accurate enough, transparent enough, and stable enough to support marketing decisions for the Tarkington Business Futures Institute (TBFI).
+
+The project uses **CALIPER** as the AI-assisted coding workflow and compares its outputs with human-coded evidence. The anchor topic is personalization: how personalized versus generic marketing experiences affect outcomes across published studies.
+
+## Why TBFI needs this
+
+Small and medium-sized businesses in the San Gabriel Valley make decisions about personalized email, advertising, and websites every week. They often need evidence faster than a custom research study can provide, but fast answers are useful only when decision-makers can inspect where the evidence came from and how reliable the coding is.
+
+TBFI’s proposed value is a tested bridge between research evidence and consultant advice: a reusable workflow, an evidence map, a decision dashboard, and a consultant playbook.
+
+## Project architecture
+
+| Product objective | What the team is building | Connection to the CEP |
+|---|---|---|
+| **PO1 · Evidence synthesis** | Validate CALIPER against human coders | AO1 extraction accuracy, AO2 outcome alignment, AO3 conclusion robustness |
+| **PO2 · Consultant decision support** | Turn validated evidence into a dashboard and playbook | Evidence updates, decision tasks, and practical recommendations |
+| **PO3 · Promotion and intake** | Promote the playbook to SGV businesses | A later digital marketing plan for spring and summer |
+
+## The evidence base
+
+The proposal uses a recent *Journal of Marketing* meta-analysis of personalization as the anchor study. The current project materials include:
+
+- **290 studies** and **1,536 effect sizes** in the anchor analysis.
+- **2,452 rows** in the authors’ `personalization.sav` replication file before analysis filters.
+- **166 full-text research PDFs** shared with the team.
+- An **11-file replication packet** containing datasets, a correlation matrix, R scripts, AMOS files, and a readme.
+
+These are evidence-availability counts from the proposal, not results from our team’s model. The final workflow must preserve the difference between an available record, an extracted candidate value, a human-checked value, and a decision-ready finding.
+
+## How the meta-analysis works
+
+1. **Read the studies.** Find experiments that test the same underlying idea, such as personalized versus generic advertising.
+2. **Code the evidence.** Extract sample sizes, effect sizes, test statistics, constructs, conditions, and moderators.
+3. **Align the records.** Connect each estimate to its study, paper, construct, context, provenance, and review state.
+4. **Combine comparable results.** Weight more precise studies appropriately and reproduce the published analysis before making substitutions.
+5. **Test the decision impact.** Check whether AI extraction or outcome classification changes the pooled conclusions.
+
+## CALIPER validation loop
+
+The team will not treat agreement between two AI outputs as proof of correctness. The workflow compares AI outputs with a human benchmark:
+
+1. Two AI coders process the same study.
+2. The team reviews disagreements and identifies unclear rules, missing evidence, or measurement differences.
+3. A reviser sharpens the coding rule without changing the construct definition.
+4. A revised rule remains only if it matches the human benchmark better.
+
+The data-preparation architecture keeps source records, normalized effect-size records, AI candidate values, aligned comparisons, and decision outputs separate. It also prohibits row-order joins and silent replacements.
+
+## My responsibility: AO3
+
+My assigned analytics objective is:
+
+> **Do coding errors change the conclusions?**
+
+I will examine how much the meta-analysis changes when AI-extracted numbers replace human values and when outcome classifications change. The planned comparison is:
+
+1. Reproduce the published results.
+2. Substitute AI-extracted numbers.
+3. Substitute outcome classifications from the relevant human and AI coding versions.
+
+The planned outputs include changes in pooled effects, heterogeneity (`τ²` and `I²`), moderator coefficients, confidence and prediction intervals, and sign or significance flips. The final deliverable is a robustness table and a short brief explaining which personalization findings remain stable and which are sensitive to coding choices.
+
+## Team analytics objectives
+
+| Objective | Lead | Main question | Planned evidence |
+|---|---|---|---|
+| AO1 | All team members | How accurately can AI extract the numbers a meta-analysis needs? | Dataverse benchmark, field-level accuracy, missed/extra effects, time and cost |
+| AO2 | Gabriela Raygoza Quintero | Can CALIPER align outcome constructs with the codebook? | Four conditions, macro-F1, Cohen’s κ, Krippendorff’s α |
+| AO3 | Yushan Huang | Do extraction or classification errors change the conclusions? | Reproduced models, AI substitutions, robustness and sensitivity outputs |
+| AO4 | Simran Kaur | Can the workflow update the evidence base and support decisions? | Human screening benchmark, recall/precision, PRISMA flow, dashboard task accuracy |
+
+## Evidence record design
+
+Each usable evidence record should preserve six kinds of information:
+
+- **Identity:** IDES, study ID, and paper ID for joins and deduplication.
+- **Effect:** estimate, variance, and direction.
+- **Construct:** outcome code, item text, and category.
+- **Context:** moderator, condition, and sample.
+- **Provenance:** page, table or figure, and supporting quote.
+- **Review state:** status, issue type, and adjudicator.
+
+## Decision support outputs
+
+The validated evidence should feed an updated evidence map, a decision dashboard built with a tool such as Looker Studio or Streamlit, and a consultant playbook. The playbook should help answer which personalization tactics work, for whom, in which channels, and where the evidence remains too thin.
+
+## Current status and limitations
+
+This is the current proposal and data-preparation direction. The team has not yet run the final model on its project data. The public portfolio should therefore show the workflow, objectives, benchmarks, and planned outputs without inventing final accuracy, pooled-effect, or business-performance results.
+
+Full-text PDFs should remain private, and the project should log model versions, prompts, coding decisions, matched and unmatched IDs, duplicate records, and any rule revisions. Human agreement and AI agreement are separate quantities and should not be treated as interchangeable.
+
+## My contribution
+
+My work focuses on AO3, reproducible analysis planning, data provenance, and the communication layer that connects robustness results to TBFI decision support. I also contributed to the project proposal, research-method documentation, and the portfolio presentation of the evidence workflow.

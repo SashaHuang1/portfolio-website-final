@@ -1,0 +1,67 @@
+---
+title: "About Me"
+page-layout: full
+---
+
+<div class="about-shell">
+
+<section class="about-hero">
+<div class="about-copy">
+<div class="eyebrow">ABOUT / MARKETING × RESEARCH</div>
+
+# A marketer who asks better questions.
+
+<p class="about-lede">I’m Yushan Huang, an MS in Digital Marketing student who connects customer empathy, creative communication, and evidence-based analysis.</p>
+
+<p class="about-body">My background spans journalism, communication, e-commerce, and marketing research across China, South Korea, and the United States. I enjoy making complex research easier to understand and more useful for a real decision.</p>
+
+<div class="about-actions"><a class="cta" href="resume.qmd">View my resume →</a><a class="secondary-link" href="projects.qmd">See selected work →</a></div>
+</div>
+
+<div class="about-portrait">
+![](assets/profile.png){fig-alt="Portrait of Yushan Huang"}
+<div class="portrait-caption"><span>Currently</span><strong>MS in Digital Marketing</strong><small>Cal Poly Pomona</small></div>
+</div>
+</section>
+
+<section class="about-stats" aria-label="Profile highlights">
+<div><strong>3</strong><span>countries across my academic and professional background</span></div>
+<div><strong>R · SQL</strong><span>tools I use to turn raw information into useful evidence</span></div>
+<div><strong>Human + AI</strong><span>the perspective behind my current CEP research</span></div>
+</section>
+
+<section class="about-section">
+<div class="section-label">Current work</div>
+<div class="work-feature">
+<div>
+<h2>Student Assistant · MHR Department</h2>
+<p class="date-line">September 2025 – Present · Cal Poly Pomona</p>
+</div>
+<p>I support the department’s LinkedIn presence and website content management. I am documenting responsibilities and measurable outcomes as they are confirmed.</p>
+</div>
+</section>
+
+<section class="about-section">
+<div class="section-label">Education</div>
+<div class="education-timeline">
+<div class="timeline-item"><span class="timeline-dot"></span><div><strong>MS, Digital Marketing</strong><p>Cal Poly Pomona · August 2025 – Present</p></div></div>
+<div class="timeline-item"><span class="timeline-dot"></span><div><strong>MA, Journalism &amp; Communication</strong><p>Kyung Hee University · 2019–2022</p></div></div>
+<div class="timeline-item"><span class="timeline-dot"></span><div><strong>BA, Journalism</strong><p>Sun Yat-sen University · 2014–2018</p></div></div>
+</div>
+</section>
+
+<section class="about-section approach-section">
+<div class="section-label">How I work</div>
+<div class="approach-grid">
+<div><span class="approach-number">01</span><h3>Find the question</h3><p>Start with the decision, audience, and context before choosing a metric or method.</p></div>
+<div><span class="approach-number">02</span><h3>Build the evidence</h3><p>Keep sources, transformations, assumptions, and uncertainty visible and reviewable.</p></div>
+<div><span class="approach-number">03</span><h3>Make it useful</h3><p>Translate analysis into a clear story, a practical recommendation, or a better next question.</p></div>
+</div>
+</section>
+
+<section class="about-closing">
+<div class="section-label">Outside the spreadsheet</div>
+<p>Curious about how culture shapes consumer behavior, why some campaigns connect and others don’t, and whether a well-organized dataset can count as self-care.</p>
+</section>
+
+</div>

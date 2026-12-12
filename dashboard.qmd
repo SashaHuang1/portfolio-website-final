@@ -1,0 +1,99 @@
+---
+title: "Website Traffic Analytics"
+page-layout: full
+format:
+  html:
+    toc: false
+---
+
+<div class="dashboard-shell analytics-shell">
+
+<section class="dashboard-hero analytics-hero">
+<div>
+<div class="eyebrow">WEBSITE TRAFFIC ANALYTICS / GA4 + GTM</div>
+
+# How visitors discover and use this portfolio
+
+<p class="dashboard-lede">This page defines the measurement plan for the portfolio website. It separates observed website activity from future analysis so that the site does not present invented traffic numbers.</p>
+
+<div class="dashboard-meta"><span>Current state · Tracking plan and QA</span><span>Audience · Prospective employers and collaborators</span></div>
+</div>
+<div class="dashboard-hero-mark analytics-mark"><span>GA4</span><small>measure what<br>helps the audience</small></div>
+</section>
+
+<section class="dashboard-metrics analytics-metrics" aria-label="Analytics status">
+<div class="metric metric-feature"><strong>Plan</strong><span>GA4 and GTM event definitions documented</span></div>
+<div class="metric"><strong>QA</strong><span>Consent, duplicate events, and attribution checks specified</span></div>
+<div class="metric"><strong>Now</strong><span>No verified production traffic displayed yet</span></div>
+<div class="metric"><strong>Next</strong><span>Connect the published site to a GA4 property</span></div>
+</section>
+
+<p class="dashboard-footnote">This page is a transparent analytics plan. It does not claim that the listed events have already generated production traffic.</p>
+
+<section class="dashboard-section">
+<div class="section-label">The visitor journey</div>
+<div class="analytics-funnel">
+<div><span>01</span><strong>Discover</strong><small>Search, LinkedIn, referral, or direct visit</small></div>
+<div><span>02</span><strong>Explore</strong><small>Home, About, Portfolio, and Skills</small></div>
+<div><span>03</span><strong>Evaluate</strong><small>CEP case study, Dashboard, or Resume</small></div>
+<div><span>04</span><strong>Connect</strong><small>Email, LinkedIn, or a future inquiry action</small></div>
+</div>
+</section>
+
+<section class="dashboard-section dashboard-two-col">
+<div>
+<div class="section-label">Core questions</div>
+<div class="objective-stack">
+<div class="objective-card"><span class="objective-code">Q1</span><div><h3>Where do visitors come from?</h3><p>Compare source, medium, campaign, landing page, device, and permitted geography.</p><small>Useful for understanding acquisition, not for guessing visitor intent.</small></div></div>
+<div class="objective-card"><span class="objective-code">Q2</span><div><h3>Which pages earn attention?</h3><p>Review page views, engaged sessions, scroll depth, and time on key portfolio pages.</p><small>Use page performance to improve the site structure and writing.</small></div></div>
+<div class="objective-card objective-highlight"><span class="objective-code">Q3</span><div><h3>Do visitors reach proof of skill?</h3><p>Track visits to the CEP case study, Resume, and Presentation pages without collecting personal information.</p><small>Connect analytics to the website’s intended audience and purpose.</small></div></div>
+</div>
+</div>
+
+<div>
+<div class="section-label">Measurement boundary</div>
+<div class="record-card analytics-record">
+<p>The site should measure useful behavior while protecting visitors’ privacy.</p>
+<div class="record-list">
+<div><span>KEEP</span><strong>Page context</strong><small>page title, location, content group</small></div>
+<div><span>KEEP</span><strong>Campaign context</strong><small>source, medium, and campaign tags</small></div>
+<div><span>AVOID</span><strong>Personal data</strong><small>names, email addresses, and free-text form content</small></div>
+<div><span>CHECK</span><strong>Consent</strong><small>accepted and declined analytics states</small></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="dashboard-section">
+<div class="section-label">Event map</div>
+<div class="table-scroll">
+<table class="analysis-table analytics-table">
+<thead><tr><th>Event</th><th>Trigger</th><th>Why it matters</th><th>Status</th></tr></thead>
+<tbody>
+<tr><th><code>page_view</code></th><td>Initial page load and valid route change</td><td>Measures page reach and landing-page behavior</td><td><span class="status-chip planned">Planned</span></td></tr>
+<tr><th><code>select_content</code></th><td>Click on a portfolio, resume, or presentation CTA</td><td>Shows which calls to action visitors use</td><td><span class="status-chip planned">Planned</span></td></tr>
+<tr><th><code>file_download</code></th><td>Resume PDF download</td><td>Measures a meaningful professional action</td><td><span class="status-chip planned">Planned</span></td></tr>
+<tr><th><code>form_start</code></th><td>First interaction with a future contact form</td><td>Separates interest from a completed inquiry</td><td><span class="status-chip future">Future</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="dashboard-section">
+<div class="section-label">QA checklist</div>
+<div class="qa-grid">
+<div><strong>01 · Consent</strong><span>Test analytics behavior when consent is accepted or declined.</span></div>
+<div><strong>02 · Attribution</strong><span>Use a tagged URL to verify source, medium, and campaign values.</span></div>
+<div><strong>03 · Duplicates</strong><span>Confirm one event per intended action and no duplicate page views.</span></div>
+<div><strong>04 · Privacy</strong><span>Keep names, emails, and free-text content out of analytics payloads.</span></div>
+</div>
+</section>
+
+<section class="dashboard-section dashboard-status">
+<div class="section-label">Current status</div>
+<div class="status-banner"><strong>Tracking plan ready for implementation</strong><span>The portfolio includes GTM hooks and a measurement blueprint. Once a GA4 property is connected, this page can be updated with verified acquisition and engagement results.</span></div>
+</section>
+
+<div class="dashboard-links"><a class="cta" href="projects.qmd">Explore the portfolio →</a><a class="secondary-link" href="presentation.qmd">See how I designed the site →</a></div>
+
+</div>

@@ -1,0 +1,192 @@
+---
+title: "Portfolio Website Presentation"
+author: "Yushan Huang"
+format:
+  revealjs:
+    theme: default
+    css: presentation.css
+    slide-number: true
+    controls: true
+    progress: true
+    transition: slide
+    code-fold: false
+---
+
+## Yushan Huang
+
+### Digital Marketing × Analytics Portfolio
+
+<div class="title-rule"></div>
+<p class="subtitle">A short tour of the website, its audience, and the thinking behind the design</p>
+<div class="title-tags"><span>WEBSITE TOUR</span><span>GA4 PLAN</span><span>REVEALJS</span></div>
+
+---
+
+## Website purpose and audience
+
+<p class="section-kicker">WEBSITE IN GENERAL · ABOUT 1 MINUTE</p>
+
+::: {.columns}
+::: {.column width="54%"}
+### Intended audience
+
+The primary audience is prospective employers and collaborators looking for a digital marketer who can communicate clearly and work with evidence.
+
+The site is designed to answer three questions quickly:
+
+- What can I do?
+- What have I worked on?
+- How do I turn analysis into a useful marketing decision?
+:::
+
+::: {.column width="46%" .product-card .dashboard-card}
+### Positioning
+
+<span class="card-label">MARKETING</span>
+Strategy, content, e-commerce, and audience understanding.
+
+<span class="card-label">ANALYTICS</span>
+R, SQL, research methods, visualization, and reproducible reporting.
+
+<span class="card-label">COMMUNICATION</span>
+Plain-language stories for people who need to use the evidence.
+:::
+:::
+
+---
+
+## Website structure
+
+<p class="section-kicker">A CLEAR PATH FROM INTRODUCTION TO PROOF</p>
+
+```mermaid
+flowchart LR
+  A[Home] --> B[About]
+  A --> C[Portfolio]
+  C --> D[CEP case study]
+  A --> E[Website Analytics]
+  A --> F[Skills]
+  A --> G[Resume]
+  A --> H[Presentation]
+```
+
+<div class="note">The navigation keeps the main path short: introduce the person, show the work, explain the evidence, and make the resume easy to reach.</div>
+
+---
+
+## Design philosophy
+
+<p class="section-kicker">CALM, EVIDENCE-FIRST, AND EASY TO SCAN</p>
+
+<div class="design-grid">
+<div><span class="design-swatch ink"></span><strong>Deep teal</strong><small>Trust and structure</small></div>
+<div><span class="design-swatch blue"></span><strong>Dusty blue</strong><small>Links and emphasis</small></div>
+<div><span class="design-swatch mist"></span><strong>Light blue</strong><small>Soft surfaces</small></div>
+<div><span class="design-swatch paper"></span><strong>Warm paper</strong><small>Readable background</small></div>
+</div>
+
+<ul>
+<li>Large headings make the portfolio easy to scan.</li>
+<li>Cards and tables organize evidence without hiding the source.</li>
+<li>Responsive CSS changes multi-column sections into single-column sections on smaller screens.</li>
+<li>Reduced-motion preferences and descriptive image text support accessibility.</li>
+</ul>
+
+---
+
+## Home and About
+
+<p class="section-kicker">BRIEF TOUR · IDENTITY AND CONTEXT</p>
+
+::: {.columns}
+::: {.column width="50%" .product-card .simulator-card}
+### Home
+
+- Hero statement: Digital Marketer & Data Enthusiast
+- Short positioning statement
+- Interactive skill reveal
+- Direct paths to work and resume
+:::
+
+::: {.column width="50%" .product-card .dashboard-card}
+### About
+
+- Professional introduction and portrait
+- Current work and education timeline
+- Three-part working approach
+- Personal detail that makes the profile memorable
+:::
+:::
+
+<div class="takeaway"><strong>Design choice</strong><br>The first two pages establish the person before asking visitors to read a long project report.</div>
+
+---
+
+## Portfolio and resume
+
+<p class="section-kicker">BRIEF TOUR · PROOF OF SKILL</p>
+
+<div class="tour-grid">
+<div class="tour-card"><span>01</span><h3>Project cards</h3><p>Visitors can scan selected work by digital marketing or analytics focus.</p></div>
+<div class="tour-card"><span>02</span><h3>CEP case study</h3><p>The current project explains CALIPER, human benchmarking, and AO3 robustness analysis for personalization evidence.</p></div>
+<div class="tour-card"><span>03</span><h3>Resume page</h3><p>The PDF stays embedded and downloadable so employers can review the full version.</p></div>
+</div>
+
+<div class="note">The CEP page distinguishes available project materials and planned analysis from final results. That keeps the portfolio credible while the project is still in progress.</div>
+
+---
+
+## Website Traffic Analytics
+
+<p class="section-kicker">WEB TRAFFIC ANALYTICS PAGE · ABOUT 1.5 MINUTES</p>
+
+| Question | Page evidence | Current status |
+|---|---|---|
+| Where do visitors come from? | Source, medium, campaign, landing page | Tracking plan |
+| Which pages earn attention? | Page views, engagement, scroll depth | Ready for GA4 |
+| Do visitors reach proof of skill? | CEP, Resume, and Presentation CTAs | Event definitions |
+
+<div class="metric-strip"><div><strong>GA4</strong><span>measurement platform</span></div><div><strong>GTM</strong><span>event implementation</span></div><div><strong>Privacy</strong><span>no personal data</span></div><div><strong>QA</strong><span>consent and duplicates</span></div></div>
+
+The page shows the measurement plan and clearly states that verified production traffic will be added only after the GA4 property is connected.
+
+---
+
+## RevealJS and technical build
+
+<p class="section-kicker">REVEALJS PRESENTATION PAGE · ABOUT 1.5 MINUTES</p>
+
+```mermaid
+flowchart LR
+  A[QMD source] --> B[Quarto render]
+  B --> C[HTML website]
+  C --> D[GitHub Pages]
+```
+
+<div class="build-grid">
+<div><strong>Source</strong><span>Markdown, YAML, HTML, and CSS stay readable in GitHub.</span></div>
+<div><strong>Reproducibility</strong><span>Changes happen in the source file and can be rendered again.</span></div>
+<div><strong>Presentation styling</strong><span>RevealJS uses the same teal and blue palette as the website.</span></div>
+<div><strong>Technical detail</strong><span>Tables, Mermaid diagrams, responsive CSS, and accessible labels are included.</span></div>
+</div>
+
+---
+
+## What the website communicates
+
+<p class="section-kicker">CLOSING TAKEAWAY</p>
+
+The website presents me as someone who can move between marketing context, research evidence, analytics implementation, and clear communication.
+
+<div class="takeaway final-takeaway"><strong>Audience</strong><span>Structure</span><span>Design</span><span>Analytics</span><span>Evidence</span></div>
+
+---
+
+## Related website pages
+
+- [Home](index.qmd)
+- [About](about.qmd)
+- [Portfolio](projects.qmd)
+- [Website Analytics](dashboard.qmd)
+- [Skills](skills.qmd)
+- [Resume](resume.qmd)
