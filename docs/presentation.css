@@ -1,0 +1,113 @@
+:root {
+  --ink: #1f3f41;
+  --blue: #52808e;
+  --mist: #8cb1bf;
+  --mauve: #8c8286;
+  --paper: #fbfaf8;
+  --charcoal: #3c3937;
+}
+
+.reveal {
+  color: var(--charcoal);
+  background:
+    radial-gradient(ellipse 45rem 30rem at 94% 0%, rgba(140,177,191,.27), transparent 70%),
+    radial-gradient(ellipse 38rem 26rem at -8% 85%, rgba(82,128,142,.13), transparent 72%),
+    var(--paper);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 29px;
+}
+
+.reveal .slides { text-align: left; }
+.reveal .slides section { padding: 1.05em 1.25em; }
+.reveal h1, .reveal h2, .reveal h3 { color: var(--ink); letter-spacing: -.035em; }
+.reveal h2 { font-size: 1.62em; margin-bottom: .18em; }
+.reveal h3 { font-size: 1.08em; margin: 0 0 .45em; }
+.reveal p, .reveal li { line-height: 1.35; }
+.reveal ul { margin-top: .45em; }
+.reveal a { color: var(--blue); }
+
+.reveal .title-rule {
+  width: 7rem;
+  height: .3rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--ink), var(--blue), var(--mist));
+  margin: 1.15rem 0 .8rem;
+}
+.reveal .subtitle { color: var(--blue); font-size: .85em; margin: 0; }
+.reveal .title-tags { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: 1.25rem; }
+.reveal .title-tags span, .reveal .card-label {
+  display: inline-block;
+  border: 1px solid rgba(82,128,142,.35);
+  border-radius: 999px;
+  padding: .3rem .65rem;
+  color: var(--ink);
+  background: rgba(255,255,255,.7);
+  font-size: .55em;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+.reveal .section-kicker {
+  color: var(--blue);
+  font-size: .48em;
+  font-weight: 800;
+  letter-spacing: .17em;
+  margin: 0 0 .8rem;
+}
+.reveal .takeaway, .reveal .note {
+  border-left: .28rem solid var(--blue);
+  background: rgba(255,255,255,.76);
+  box-shadow: 0 12px 30px rgba(31,63,65,.08);
+  padding: .8rem 1rem;
+  margin-top: 1rem;
+  border-radius: .15rem .7rem .7rem .15rem;
+}
+.reveal .takeaway strong { color: var(--ink); }
+.reveal .columns { gap: 1rem; }
+.reveal .product-card {
+  min-height: 10rem;
+  padding: 1.15rem 1.25rem;
+  border: 1px solid rgba(82,128,142,.25);
+  border-radius: 1rem;
+  background: linear-gradient(145deg, rgba(255,255,255,.94), rgba(232,242,244,.76));
+  box-shadow: 0 18px 42px rgba(31,63,65,.1);
+}
+.reveal .simulator-card { border-top: .3rem solid var(--ink); }
+.reveal .dashboard-card { border-top: .3rem solid var(--blue); }
+.reveal .card-label { margin-top: 1rem; font-size: .46em; }
+
+.reveal table { width: 100%; border-collapse: collapse; font-size: .62em; background: rgba(255,255,255,.82); box-shadow: 0 12px 30px rgba(31,63,65,.08); }
+.reveal th { background: var(--ink); color: white; font-weight: 700; }
+.reveal td, .reveal th { border: 1px solid rgba(82,128,142,.22); padding: .48em .65em; }
+.reveal tr:nth-child(even) td { background: rgba(140,177,191,.12); }
+.reveal .note { font-size: .66em; padding: .6rem .8rem; }
+
+.reveal .mermaid { background: rgba(255,255,255,.7); border: 1px solid rgba(82,128,142,.24); border-radius: 1rem; padding: 1rem; box-shadow: 0 16px 36px rgba(31,63,65,.09); }
+.reveal .status-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin-top: 1.4rem; }
+.reveal .status-list > div { min-height: 5.2rem; padding: .8rem; border-top: .28rem solid var(--blue); border-radius: .75rem; background: rgba(255,255,255,.78); box-shadow: 0 12px 28px rgba(31,63,65,.08); font-size: .66em; }
+.reveal .status-list strong { color: var(--ink); }
+.reveal .status-dot { display: inline-block; width: .65rem; height: .65rem; border-radius: 50%; margin-right: .35rem; background: var(--mist); }
+.reveal .status-dot.complete { background: #4c927c; }
+.reveal .status-dot.pending { background: #d39a53; }
+.reveal .status-dot.boundary { background: var(--mauve); }
+.reveal .final-takeaway { display: flex; flex-wrap: wrap; gap: .55rem; align-items: center; border-left: 0; border-top: .3rem solid var(--blue); border-radius: .8rem; }
+.reveal .final-takeaway span, .reveal .final-takeaway strong { padding: .45rem .7rem; border-radius: .55rem; background: rgba(140,177,191,.2); font-size: .65em; }
+.reveal .design-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: .75rem; margin: 1rem 0 1.1rem; }
+.reveal .design-grid > div { display: grid; grid-template-columns: 2rem 1fr; column-gap: .55rem; align-items: center; padding: .7rem; border: 1px solid rgba(82,128,142,.25); border-radius: .7rem; background: rgba(255,255,255,.76); }
+.reveal .design-grid strong { color: var(--ink); font-size: .62em; }
+.reveal .design-grid small { grid-column: 2; color: #657477; font-size: .52em; }
+.reveal .design-swatch { grid-row: 1 / span 2; width: 1.7rem; height: 1.7rem; border-radius: .45rem; box-shadow: inset 0 0 0 1px rgba(31,63,65,.13); }
+.reveal .design-swatch.ink { background: #1f3f41; }.reveal .design-swatch.blue { background: #52808e; }.reveal .design-swatch.mist { background: #8cb1bf; }.reveal .design-swatch.paper { background: #fbfaf8; }
+.reveal .tour-grid, .reveal .build-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin: 1rem 0; }
+.reveal .tour-card, .reveal .build-grid > div { min-height: 6.2rem; padding: .9rem 1rem; border: 1px solid rgba(82,128,142,.25); border-radius: .8rem; background: linear-gradient(145deg, rgba(255,255,255,.95), rgba(232,242,244,.75)); box-shadow: 0 12px 28px rgba(31,63,65,.08); }
+.reveal .tour-card > span { color: var(--blue); font-size: .65em; font-weight: 850; letter-spacing: .12em; }
+.reveal .tour-card h3 { margin: .45rem 0 .25rem; }.reveal .tour-card p { font-size: .62em; margin: 0; color: #657477; }
+.reveal .build-grid { grid-template-columns: repeat(2, 1fr); }.reveal .build-grid strong { display: block; color: var(--ink); font-size: .72em; margin-bottom: .35rem; }.reveal .build-grid span { display: block; color: #657477; font-size: .62em; line-height: 1.4; }
+.reveal .source-note { font-size: .58em; color: #758183; }
+.reveal .progress { color: var(--blue); }
+.reveal .controls { color: var(--blue); }
+
+@media (max-width: 900px) {
+  .reveal { font-size: 24px; }
+  .reveal .status-list { grid-template-columns: 1fr; }
+  .reveal .design-grid, .reveal .tour-grid, .reveal .build-grid { grid-template-columns: repeat(2, 1fr); }
+}
